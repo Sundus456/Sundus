@@ -1,2 +1,2 @@
 # Sundus
-My personal repository
+Hi there
